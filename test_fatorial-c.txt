@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int fatorial(int n);
+
+int main() {
+
+    printf("0! = %d\n", fatorial(0));
+    printf("1! = %d\n", fatorial(1));
+    printf("6! = %d\n", fatorial(6));
+
+    printf("Criado por Ana");
+
+    return 0;
+}
